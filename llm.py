@@ -47,7 +47,8 @@ def find_key(api_key):
     """Return the given key, or the key of the project."""
     key = api_key or get_api_key()
     if not key:
-        raise LLMError("There is no Gemini API key. Put it in .streamlit/secrets.toml.")
+        raise LLMError("This needs a Gemini API key. Paste your own free key in the side panel, "
+                       "or put it in .streamlit/secrets.toml.")
     return key
 
 

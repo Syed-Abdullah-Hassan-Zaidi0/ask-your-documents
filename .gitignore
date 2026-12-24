@@ -1,0 +1,14 @@
+# The file with the real API key must never go to GitHub
+.streamlit/secrets.toml
+.env
+
+# Files that Python and pytest create by themselves
+.venv/
+__pycache__/
+.pytest_cache/
+
+# The PDFs belong to the Ministry of Finance. Their links are in sources.csv
+documents/*.pdf
+
+# Created by read_documents.py. The app only needs data/chunks.json
+data/pages.json

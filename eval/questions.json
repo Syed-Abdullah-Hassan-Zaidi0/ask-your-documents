@@ -1,0 +1,975 @@
+[
+ {
+  "type": "direct",
+  "question": "What were ICT exports in July-March FY 2025?",
+  "answer": "US$ 2.825 billion",
+  "must_contain": [
+   [
+    "2.825",
+    "2,825"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 3
+    }
+   ]
+  ],
+  "id": 1
+ },
+ {
+  "type": "direct",
+  "question": "How many broadband subscribers were there in March 2025?",
+  "answer": "147.2 million",
+  "must_contain": [
+   [
+    "147.2"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 1
+    },
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 7
+    },
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 10
+    }
+   ]
+  ],
+  "id": 2
+ },
+ {
+  "type": "direct",
+  "question": "How many broadband subscribers were there in March 2024?",
+  "answer": "135.4 million",
+  "must_contain": [
+   [
+    "135.4"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2023_24.pdf",
+     "page": 8
+    },
+    {
+     "document": "it_telecom_2023_24.pdf",
+     "page": 9
+    }
+   ]
+  ],
+  "id": 3
+ },
+ {
+  "type": "direct",
+  "question": "How many mobile cell sites were working in December 2024?",
+  "answer": "57,063",
+  "must_contain": [
+   [
+    "57,063"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 7
+    },
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 11
+    }
+   ]
+  ],
+  "id": 4
+ },
+ {
+  "type": "direct",
+  "question": "What were telecom revenues in 2021-22?",
+  "answer": "Rs 717 billion",
+  "must_contain": [
+   [
+    "717"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 7
+    },
+    {
+     "document": "it_telecom_2025_26.pdf",
+     "page": 9
+    }
+   ]
+  ],
+  "id": 5
+ },
+ {
+  "type": "direct",
+  "question": "How much was invested in the telecom sector in 2023-24?",
+  "answer": "US$ 765 million",
+  "must_contain": [
+   [
+    "765"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 7
+    }
+   ]
+  ],
+  "id": 6
+ },
+ {
+  "type": "direct",
+  "question": "What was Pakistan's position in the Global Cybersecurity Index before 2024?",
+  "answer": "79th",
+  "must_contain": [
+   [
+    "79th"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 7
+    }
+   ]
+  ],
+  "id": 7
+ },
+ {
+  "type": "direct",
+  "question": "Which 6 GHz frequency range did PTA open for unlicensed use?",
+  "answer": "5,925-6,425 MHz",
+  "must_contain": [
+   [
+    "5,925"
+   ],
+   [
+    "6,425"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 7
+    }
+   ]
+  ],
+  "id": 8
+ },
+ {
+  "type": "direct",
+  "question": "How many non-PhD faculty members did universities in Punjab have in 2021-22?",
+  "answer": "14,382",
+  "must_contain": [
+   [
+    "14,382"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2023_24.pdf",
+     "page": 17
+    }
+   ]
+  ],
+  "id": 9
+ },
+ {
+  "type": "direct",
+  "question": "How many PhD faculty members were there in Pakistani universities in 2021-22?",
+  "answer": "21,702",
+  "must_contain": [
+   [
+    "21,702"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2023_24.pdf",
+     "page": 16
+    },
+    {
+     "document": "education_2023_24.pdf",
+     "page": 17
+    }
+   ]
+  ],
+  "id": 10
+ },
+ {
+  "type": "direct",
+  "question": "What was the total federal expenditure on education in 2019-20?",
+  "answer": "Rs 114,566 million",
+  "must_contain": [
+   [
+    "114,566"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2023_24.pdf",
+     "page": 8
+    },
+    {
+     "document": "education_2024_25.pdf",
+     "page": 8
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 9
+    }
+   ]
+  ],
+  "id": 11
+ },
+ {
+  "type": "direct",
+  "question": "What was Punjab's development expenditure on education in 2020-21?",
+  "answer": "Rs 32,964 million",
+  "must_contain": [
+   [
+    "32,964"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2023_24.pdf",
+     "page": 8
+    },
+    {
+     "document": "education_2024_25.pdf",
+     "page": 8
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 9
+    }
+   ]
+  ],
+  "id": 12
+ },
+ {
+  "type": "direct",
+  "question": "How much did Sindh allocate for education in its Annual Development Programme 2025-26?",
+  "answer": "Rs 102.8 billion",
+  "must_contain": [
+   [
+    "102.8"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2025_26.pdf",
+     "page": 11
+    }
+   ]
+  ],
+  "id": 13
+ },
+ {
+  "type": "direct",
+  "question": "How much money is planned for the Chief Minister's School Meal Programme in Punjab?",
+  "answer": "Rs 7 billion",
+  "must_contain": [
+   [
+    "7 billion"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2025_26.pdf",
+     "page": 11
+    }
+   ]
+  ],
+  "id": 14
+ },
+ {
+  "type": "direct",
+  "question": "How many students were enrolled in universities in 2019-20, in thousands?",
+  "answer": "2001.7 thousand",
+  "must_contain": [
+   [
+    "2001.7",
+    "2,001.7"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2023_24.pdf",
+     "page": 3
+    },
+    {
+     "document": "education_2024_25.pdf",
+     "page": 4
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 5
+    }
+   ]
+  ],
+  "id": 15
+ },
+ {
+  "type": "direct",
+  "question": "How many primary school teachers were there in 2023-24, in thousands?",
+  "answer": "439.735 thousand",
+  "must_contain": [
+   [
+    "439.7"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2025_26.pdf",
+     "page": 5
+    }
+   ]
+  ],
+  "id": 16
+ },
+ {
+  "type": "direct",
+  "question": "What was Pakistan's literacy rate in 2024-25?",
+  "answer": "63 percent",
+  "must_contain": [
+   [
+    "63 percent",
+    "63%",
+    "63.0"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2025_26.pdf",
+     "page": 1
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 3
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 6
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 7
+    }
+   ]
+  ],
+  "id": 17
+ },
+ {
+  "type": "direct",
+  "question": "What was the literacy rate in Balochistan in 2020-21?",
+  "answer": "54.5 percent",
+  "must_contain": [
+   [
+    "54.5"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2023_24.pdf",
+     "page": 4
+    }
+   ]
+  ],
+  "id": 18
+ },
+ {
+  "type": "direct",
+  "question": "What was transport inflation (CPI) in July-April FY 2026?",
+  "answer": "7.2 percent",
+  "must_contain": [
+   [
+    "7.2"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "inflation_2025_26.pdf",
+     "page": 4
+    }
+   ]
+  ],
+  "id": 19
+ },
+ {
+  "type": "direct",
+  "question": "Which CPI component had the highest inflation in July-April FY 2026, and how high was it?",
+  "answer": "Miscellaneous, 18.4 percent",
+  "must_contain": [
+   [
+    "miscellaneous"
+   ],
+   [
+    "18.4"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "inflation_2025_26.pdf",
+     "page": 4
+    }
+   ]
+  ],
+  "id": 20
+ },
+ {
+  "type": "direct",
+  "question": "What was the international price of sugar in April 2026?",
+  "answer": "US$ 320 per metric ton",
+  "must_contain": [
+   [
+    "320"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "inflation_2025_26.pdf",
+     "page": 11
+    }
+   ]
+  ],
+  "id": 21
+ },
+ {
+  "type": "direct",
+  "question": "What was the price of crude oil per barrel in April 2026?",
+  "answer": "US$ 120.4",
+  "must_contain": [
+   [
+    "120.4"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "inflation_2025_26.pdf",
+     "page": 11
+    }
+   ]
+  ],
+  "id": 22
+ },
+ {
+  "type": "direct",
+  "question": "What was the average retail price of garlic per kg in July-April 2023-24?",
+  "answer": "Rs 520.29",
+  "must_contain": [
+   [
+    "520.29"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "inflation_2023_24.pdf",
+     "page": 24
+    },
+    {
+     "document": "inflation_2024_25.pdf",
+     "page": 24
+    }
+   ]
+  ],
+  "id": 23
+ },
+ {
+  "type": "direct",
+  "question": "What was the FAO Food Price Index in April 2026?",
+  "answer": "130.7 points",
+  "must_contain": [
+   [
+    "130.7"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "inflation_2025_26.pdf",
+     "page": 11
+    }
+   ]
+  ],
+  "id": 24
+ },
+ {
+  "type": "direct",
+  "question": "How many items does the Wholesale Price Index cover, and from how many cities?",
+  "answer": "419 items, 19 cities",
+  "must_contain": [
+   [
+    "419"
+   ],
+   [
+    "19 "
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "inflation_2023_24.pdf",
+     "page": 7
+    },
+    {
+     "document": "inflation_2024_25.pdf",
+     "page": 7
+    },
+    {
+     "document": "inflation_2025_26.pdf",
+     "page": 8
+    }
+   ]
+  ],
+  "id": 25
+ },
+ {
+  "type": "two pages",
+  "question": "How did ICT exports change between July-March FY 2025 and July-March FY 2026?",
+  "answer": "US$ 2.825 billion to 3.38 billion",
+  "must_contain": [
+   [
+    "2.8"
+   ],
+   [
+    "3.38",
+    "3,388"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 3
+    }
+   ],
+   [
+    {
+     "document": "it_telecom_2025_26.pdf",
+     "page": 1
+    },
+    {
+     "document": "it_telecom_2025_26.pdf",
+     "page": 2
+    },
+    {
+     "document": "it_telecom_2025_26.pdf",
+     "page": 3
+    }
+   ]
+  ],
+  "id": 26
+ },
+ {
+  "type": "two pages",
+  "question": "Compare the number of broadband subscribers in March 2024 and March 2025.",
+  "answer": "135.4 million and 147.2 million",
+  "must_contain": [
+   [
+    "135.4"
+   ],
+   [
+    "147.2"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2023_24.pdf",
+     "page": 8
+    },
+    {
+     "document": "it_telecom_2023_24.pdf",
+     "page": 9
+    }
+   ],
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 1
+    },
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 7
+    },
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 10
+    }
+   ]
+  ],
+  "id": 27
+ },
+ {
+  "type": "two pages",
+  "question": "How did average CPI inflation in July-April change from FY 2024 to FY 2026?",
+  "answer": "26.0 percent to 6.2 percent",
+  "must_contain": [
+   [
+    "26.0",
+    "26 percent",
+    "26%"
+   ],
+   [
+    "6.2"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "inflation_2023_24.pdf",
+     "page": 5
+    },
+    {
+     "document": "inflation_2024_25.pdf",
+     "page": 4
+    }
+   ],
+   [
+    {
+     "document": "inflation_2025_26.pdf",
+     "page": 2
+    },
+    {
+     "document": "inflation_2025_26.pdf",
+     "page": 3
+    },
+    {
+     "document": "inflation_2025_26.pdf",
+     "page": 4
+    }
+   ]
+  ],
+  "id": 28
+ },
+ {
+  "type": "two pages",
+  "question": "How many broadband subscribers were there in March 2023 and in March 2026?",
+  "answer": "124.4 million and 161 million",
+  "must_contain": [
+   [
+    "124.4"
+   ],
+   [
+    "161"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2023_24.pdf",
+     "page": 9
+    }
+   ],
+   [
+    {
+     "document": "it_telecom_2025_26.pdf",
+     "page": 1
+    },
+    {
+     "document": "it_telecom_2025_26.pdf",
+     "page": 14
+    },
+    {
+     "document": "it_telecom_2025_26.pdf",
+     "page": 15
+    }
+   ]
+  ],
+  "id": 29
+ },
+ {
+  "type": "two pages",
+  "question": "What was Sindh's total education expenditure in 2020-21 and in 2024-25?",
+  "answer": "Rs 194,256 million and Rs 369,139 million",
+  "must_contain": [
+   [
+    "194,256"
+   ],
+   [
+    "369,139"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2023_24.pdf",
+     "page": 8
+    },
+    {
+     "document": "education_2024_25.pdf",
+     "page": 8
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 9
+    }
+   ],
+   [
+    {
+     "document": "education_2025_26.pdf",
+     "page": 10
+    }
+   ]
+  ],
+  "id": 30
+ },
+ {
+  "type": "two pages",
+  "question": "Compare Punjab's total education expenditure in 2019-20 and 2024-25.",
+  "answer": "Rs 372,940 million and Rs 177,985 million",
+  "must_contain": [
+   [
+    "372,940"
+   ],
+   [
+    "177,985"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2023_24.pdf",
+     "page": 8
+    },
+    {
+     "document": "education_2024_25.pdf",
+     "page": 8
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 9
+    }
+   ],
+   [
+    {
+     "document": "education_2025_26.pdf",
+     "page": 10
+    }
+   ]
+  ],
+  "id": 31
+ },
+ {
+  "type": "two pages",
+  "question": "How did the national literacy rate change from 2020-21 to 2024-25?",
+  "answer": "62.8 percent to 63 percent",
+  "must_contain": [
+   [
+    "62.8"
+   ],
+   [
+    "63 percent",
+    "63%",
+    "63.0"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "education_2023_24.pdf",
+     "page": 4
+    }
+   ],
+   [
+    {
+     "document": "education_2025_26.pdf",
+     "page": 1
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 3
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 6
+    },
+    {
+     "document": "education_2025_26.pdf",
+     "page": 7
+    }
+   ]
+  ],
+  "id": 32
+ },
+ {
+  "type": "two pages",
+  "question": "Compare the growth of ICT exports in July-March FY 2025 and FY 2026.",
+  "answer": "23.7 percent and 19.7 percent",
+  "must_contain": [
+   [
+    "23.7"
+   ],
+   [
+    "19.7"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 3
+    }
+   ],
+   [
+    {
+     "document": "it_telecom_2025_26.pdf",
+     "page": 3
+    }
+   ]
+  ],
+  "id": 33
+ },
+ {
+  "type": "two pages",
+  "question": "What were telecom revenues in July-March FY 2024 and in July-March FY 2025?",
+  "answer": "Rs 735 billion and Rs 803 billion",
+  "must_contain": [
+   [
+    "735"
+   ],
+   [
+    "803"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2023_24.pdf",
+     "page": 8
+    }
+   ],
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 1
+    },
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 7
+    }
+   ]
+  ],
+  "id": 34
+ },
+ {
+  "type": "two pages",
+  "question": "Compare the total number of telecom subscribers in March 2024 and March 2025.",
+  "answer": "194.6 million and 199.9 million",
+  "must_contain": [
+   [
+    "194.6"
+   ],
+   [
+    "199.9"
+   ]
+  ],
+  "pages": [
+   [
+    {
+     "document": "it_telecom_2023_24.pdf",
+     "page": 8
+    },
+    {
+     "document": "it_telecom_2023_24.pdf",
+     "page": 10
+    },
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 10
+    },
+    {
+     "document": "it_telecom_2025_26.pdf",
+     "page": 14
+    }
+   ],
+   [
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 1
+    },
+    {
+     "document": "it_telecom_2024_25.pdf",
+     "page": 10
+    }
+   ]
+  ],
+  "id": 35
+ },
+ {
+  "type": "no answer",
+  "question": "How much did Pakistan spend on defence in 2024-25?",
+  "answer": "Not in the documents",
+  "must_contain": [],
+  "pages": [],
+  "id": 36
+ },
+ {
+  "type": "no answer",
+  "question": "What was the price of petrol in India in 2025?",
+  "answer": "Not in the documents",
+  "must_contain": [],
+  "pages": [],
+  "id": 37
+ },
+ {
+  "type": "no answer",
+  "question": "What was the literacy rate of Sri Lanka in 2024-25?",
+  "answer": "Not in the documents",
+  "must_contain": [],
+  "pages": [],
+  "id": 38
+ },
+ {
+  "type": "no answer",
+  "question": "How many cars were sold in Pakistan in 2022-23?",
+  "answer": "Not in the documents",
+  "must_contain": [],
+  "pages": [],
+  "id": 39
+ },
+ {
+  "type": "no answer",
+  "question": "What were Pakistan's ICT exports in FY 2028?",
+  "answer": "Not in the documents",
+  "must_contain": [],
+  "pages": [],
+  "id": 40
+ }
+]

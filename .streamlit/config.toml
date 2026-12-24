@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#000080"
+textColor = "#111111"
+baseRadius = "none"
+font = "Tahoma, Verdana, sans-serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

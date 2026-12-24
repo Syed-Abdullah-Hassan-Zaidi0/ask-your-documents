@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<!-- The public web demo on GitHub Pages. It runs the same Python files inside the visitor's browser, with stlite.
+     There is no API key in this page. On your own computer, use "streamlit run app.py" instead. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask Your Documents</title>
+<meta name="description" content="Ask questions about PDF documents. Every answer shows its document and page.">
+<meta property="og:title" content="Ask Your Documents">
+<meta property="og:description" content="Ask questions about PDF documents. Every answer shows its document and page.">
+<meta property="og:image" content="https://syed-abdullah-hassan-zaidi0.github.io/ask-your-documents/docs/screenshot.png">
+<!-- stlite = Streamlit that runs in the browser -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.css">
+<style>
+  html, body { margin: 0; min-height: 100%; background: #008080; }
+  /* The window that visitors see while Python is loading */
+  #splash { position: fixed; inset: 0; z-index: 1000000; display: grid; place-items: center; padding: 1rem;
+            background: #008080; font: 1rem/1.5 Tahoma, Verdana, sans-serif; color: #111; }
+  .window { box-sizing: border-box; width: min(30rem, 100%); background: #d4d0c8; padding: 4px;
+            border: 2px solid; border-color: #fff #55524c #55524c #fff; box-shadow: 6px 6px 0 #00000055; }
+  .bar { background: linear-gradient(90deg, #000080, #1084d0); color: #fff; font-weight: bold; padding: .3rem .6rem; }
+  .inside { padding: 1.1rem 1rem; }
+  .inside img { width: 100%; display: block; margin-bottom: 1rem; }
+  .inside p { margin: 0 0 1rem; }
+  .track { height: 20px; background: #fff; border: 2px solid; border-color: #55524c #fff #fff #55524c; overflow: hidden; }
+  .track i { display: block; width: 35%; height: 100%; animation: slide 1.8s steps(12) infinite alternate;
+             background: repeating-linear-gradient(90deg, #000080 0 10px, transparent 10px 13px); }
+  @keyframes slide { from { transform: translateX(0); } to { transform: translateX(185%); } }
+  @media (prefers-reduced-motion: reduce) { .track i { animation: none; width: 100%; } }
+</style>
+</head>
+<body>
+<div id="splash" role="status">
+  <div class="window">
+    <div class="bar">ASKDOCS.EXE</div>
+    <div class="inside">
+      <img src="design/title.svg" alt="Ask Your Documents">
+      <p id="message">Loading Python in your browser. The first visit can take a minute.</p>
+      <div class="track" aria-hidden="true"><i></i></div>
+      <noscript><p>This app needs JavaScript. Please turn it on and reload the page.</p></noscript>
+    </div>
+  </div>
+</div>
+
+<!-- The files of the app. They are the same files that run on a computer. -->
+<streamlit-app>
+  <app-file name="app.py" url="app.py" entrypoint></app-file>
+  <app-file name="answer.py" url="answer.py"></app-file>
+  <app-file name="chunker.py" url="chunker.py"></app-file>
+  <app-file name="config.py" url="config.py"></app-file>
+  <app-file name="embeddings.py" url="embeddings.py"></app-file>
+  <app-file name="llm.py" url="llm.py"></app-file>
+  <app-file name="look.py" url="look.py"></app-file>
+  <app-file name="pdf_columns.py" url="pdf_columns.py"></app-file>
+  <app-file name="pdf_reader.py" url="pdf_reader.py"></app-file>
+  <app-file name="pdf_tables.py" url="pdf_tables.py"></app-file>
+  <app-file name="prompts.py" url="prompts.py"></app-file>
+  <app-file name="run_eval.py" url="run_eval.py"></app-file>
+  <app-file name="search.py" url="search.py"></app-file>
+  <app-file name="suggested_questions.json" url="suggested_questions.json"></app-file>
+  <app-file name="saved_answers.json" url="saved_answers.json"></app-file>
+  <app-file name="data/chunks.json" url="data/chunks.json"></app-file>
+  <app-file name="data/embeddings.npz" url="data/embeddings.npz"></app-file>
+  <app-file name="eval/questions.json" url="eval/questions.json"></app-file>
+  <app-file name="eval/results/meaning.json" url="eval/results/meaning.json"></app-file>
+  <app-file name="eval/results/hybrid.json" url="eval/results/hybrid.json"></app-file>
+  <app-file name="eval/results/reranked.json" url="eval/results/reranked.json"></app-file>
+  <app-file name="design/retro.css" url="design/retro.css"></app-file>
+  <app-file name="design/header.html" url="design/header.html"></app-file>
+  <app-file name="design/scanner.html" url="design/scanner.html"></app-file>
+  <app-file name="design/title.svg" url="design/title.svg"></app-file>
+  <app-file name="design/flying_pages.svg" url="design/flying_pages.svg"></app-file>
+  <app-file name=".streamlit/config.toml" url=".streamlit/config.toml"></app-file>
+  <!-- Only for the browser: an empty stand-in for a package that draws pages -->
+  <app-file name="pypdfium2.py" url="browser/pypdfium2.py"></app-file>
+  <!-- These packages come from a fast public server. The other packages are added below. -->
+  <app-requirements>
+    numpy
+    pandas
+    pillow
+    cryptography
+    charset-normalizer
+  </app-requirements>
+</streamlit-app>
+
+<script>
+  // These packages are in our own "wheels" folder (see make_wheels.py)
+  const wheels = ["pdfminer_six-20260107", "pdfplumber-0.11.11", "rank_bm25-0.2.2"];
+  document.querySelector("app-requirements").append(
+    ...wheels.map(name => "\n" + new URL(`wheels/${name}-py3-none-any.whl`, location.href)));
+
+  const splash = document.getElementById("splash"), message = document.getElementById("message");
+  // Tell the visitor that it still works when it takes long
+  const slow = setTimeout(() => { message.textContent = "Still loading. On a slow connection this can take a few minutes."; }, 60000);
+  // Hide the loading window when the app is on the page
+  const watcher = new MutationObserver(() => {
+    if (!document.querySelector(".title-bar, [data-testid='stException']")) return;
+    clearTimeout(slow);
+    watcher.disconnect();
+    splash.remove();
+  });
+  watcher.observe(document.body, { childList: true, subtree: true });
+  // Show a clear message when stlite cannot be loaded
+  function failed() {
+    clearTimeout(slow);
+    message.innerHTML = 'The app could not load. Check your connection and reload the page, or <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/ask-your-documents">run it on your computer</a>.';
+  }
+</script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.js" onerror="failed()"></script>
+</body>
+</html>

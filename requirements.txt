@@ -1,0 +1,16 @@
+# The web app
+streamlit==1.69.0
+# Read text and tables from PDFs
+pdfplumber==0.11.11
+# Read table data
+pandas==3.1.2
+# Work with vectors
+numpy==2.5.5
+# Keyword search
+rank-bm25==0.2.2
+# Official Google Gemini library
+google-genai==3.12.0
+# Runs the tests
+pytest==9.2.0
+# Creates the small PDFs for the tests
+reportlab==5.2.0

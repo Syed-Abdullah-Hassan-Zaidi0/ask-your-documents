@@ -1,0 +1,55 @@
+{
+ "all": [
+  "What were ICT exports in July-March FY 2025?",
+  "How many broadband subscribers were there in March 2025?",
+  "What was Pakistan's literacy rate in 2024-25?",
+  "How did average CPI inflation in July-April change from FY 2025 to FY 2026?",
+  "How much did Sindh allocate for education in its Annual Development Programme 2025-26?",
+  "How much did Pakistan spend on defence in 2024-25?"
+ ],
+ "it_telecom_2023_24.pdf": [
+  "How many broadband subscribers were there in March 2024?",
+  "What were telecom revenues in July-March FY 2024?",
+  "How many telecom subscribers were there in total in March 2024?"
+ ],
+ "it_telecom_2024_25.pdf": [
+  "What were ICT exports in July-March FY 2025?",
+  "How many broadband subscribers were there in March 2025?",
+  "How many mobile cell sites were working in December 2024?"
+ ],
+ "it_telecom_2025_26.pdf": [
+  "What were ICT exports in July-March FY 2026?",
+  "By how much did ICT exports grow in July-March FY 2026?",
+  "How many broadband subscribers were there in March 2026?"
+ ],
+ "education_2023_24.pdf": [
+  "What was the literacy rate in Balochistan in 2020-21?",
+  "How many PhD faculty members were there in Pakistani universities in 2021-22?",
+  "What was Punjab's development expenditure on education in 2020-21?"
+ ],
+ "education_2024_25.pdf": [
+  "What is the literacy rate according to the Census 2023?",
+  "What was the total federal expenditure on education in 2019-20?",
+  "How many students were enrolled in universities in 2019-20?"
+ ],
+ "education_2025_26.pdf": [
+  "What was Pakistan's literacy rate in 2024-25?",
+  "How much did Sindh allocate for education in its Annual Development Programme 2025-26?",
+  "How many primary school teachers were there in 2023-24?"
+ ],
+ "inflation_2023_24.pdf": [
+  "What was average CPI inflation in July-April FY 2024?",
+  "What was the average retail price of garlic per kg in July-April 2023-24?",
+  "How many items does the Wholesale Price Index cover?"
+ ],
+ "inflation_2024_25.pdf": [
+  "What was average CPI inflation in July-April FY 2025?",
+  "How did CPI inflation change from July-April FY 2024 to July-April FY 2025?",
+  "How many items does the Wholesale Price Index cover?"
+ ],
+ "inflation_2025_26.pdf": [
+  "What was transport inflation in July-April FY 2026?",
+  "What was the international price of sugar in April 2026?",
+  "What was the price of crude oil in April 2026?"
+ ]
+}

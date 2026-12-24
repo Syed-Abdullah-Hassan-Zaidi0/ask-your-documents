@@ -1,0 +1,1202 @@
+[
+ {
+  "id": 1,
+  "type": "direct",
+  "reply": "ICT export of services increased to US$ 2.825 billion (2,825 million) during July - March FY 2025.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 3
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 1
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 3
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 1
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 2
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 2,
+  "type": "direct",
+  "reply": "By March 2025, there were 147.2 million broadband subscribers in Pakistan.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 10
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 1
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 14
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 9
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 3,
+  "type": "direct",
+  "reply": "As of March 2024, broadband subscriptions in Pakistan reached 135.4 million.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 9
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 8
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 10
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 9
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 1
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 4,
+  "type": "direct",
+  "reply": "By December 2024, there were 57,063 operational cell sites.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 11
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 15
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 9
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 12
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 5,
+  "type": "direct",
+  "reply": "Telecom revenues in 2021-22 were Rs 717 billion.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 9
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 8
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 15
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 11
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 6,
+  "type": "direct",
+  "reply": "In 2023-24, telecom investment totaled US $ 766 million.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 9
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 8
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 11
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 7
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": false,
+  "correct": false
+ },
+ {
+  "id": 7,
+  "type": "direct",
+  "reply": "Before September 2024, Pakistan held the 79th position in the Global Cybersecurity Index.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 12
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 2
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 9
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 8
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 8,
+  "type": "direct",
+  "reply": "PTA unlocked the 6 GHz spectrum band ranging from 5,925 to 6,425 MHz for unlicensed use.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 10
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 8
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 10
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 8
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 9,
+  "type": "direct",
+  "reply": "Universities in Punjab had 14,382 non-PhD faculty members in 2021-22.",
+  "found_pages": [
+   {
+    "document": "education_2023_24.pdf",
+    "page": 17
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 15
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 19
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 16
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 1
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 10,
+  "type": "direct",
+  "reply": "There were 21,702 PhD faculty members in Pakistani Higher Education Institutions in 2021-22.",
+  "found_pages": [
+   {
+    "document": "education_2023_24.pdf",
+    "page": 17
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 16
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 16
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 21
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 15
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 11,
+  "type": "direct",
+  "reply": "The total federal expenditure on education in 2019-20 was Rs 114,566 million.",
+  "found_pages": [
+   {
+    "document": "education_2023_24.pdf",
+    "page": 8
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 8
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 9
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 7
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 10
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 12,
+  "type": "direct",
+  "reply": "Punjab's development expenditure on education in 2020-21 was 32,964 million Rs.",
+  "found_pages": [
+   {
+    "document": "education_2023_24.pdf",
+    "page": 8
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 8
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 9
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 9
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 7
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 13,
+  "type": "direct",
+  "reply": "In the Annual Development Programme for 2025-26, Sindh allocated a total of Rs 102.8 billion for the education sector.",
+  "found_pages": [
+   {
+    "document": "education_2025_26.pdf",
+    "page": 11
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 9
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 11
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 12
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 9
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 14,
+  "type": "direct",
+  "reply": "The Chief Minister's School Meal Programme in Punjab has been allocated Rs 7 billion.",
+  "found_pages": [
+   {
+    "document": "education_2025_26.pdf",
+    "page": 11
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 9
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 9
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 12
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 10
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 15,
+  "type": "direct",
+  "reply": "The enrolment in universities in 2019-20 was recorded at 2,001,695 (or 2,001.7 thousand).",
+  "found_pages": [
+   {
+    "document": "education_2024_25.pdf",
+    "page": 4
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 21
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 21
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 20
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 4
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 16,
+  "type": "direct",
+  "reply": "In 2023-24, there were 439.735 thousand primary school teachers. Alternatively, table 10.3 records 439.7 thousand primary school teachers in 2023-24.",
+  "found_pages": [
+   {
+    "document": "education_2025_26.pdf",
+    "page": 5
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 22
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 4
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 3
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 2
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 17,
+  "type": "direct",
+  "reply": "In 2024-25, Pakistan's literacy rate for individuals aged 10 and above rose to 63 percent, with male literacy at 73 percent and female literacy at 54 percent.",
+  "found_pages": [
+   {
+    "document": "education_2025_26.pdf",
+    "page": 6
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 7
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 1
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 5
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 1
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 18,
+  "type": "direct",
+  "reply": "According to the Labour Force Survey 2020-21, the total literacy rate for individuals aged 10 years and above in Balochistan was 54.5 percent, with 69.4 percent for males and 36.8 percent for females.",
+  "found_pages": [
+   {
+    "document": "education_2023_24.pdf",
+    "page": 4
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 6
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 5
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 4
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 5
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 19,
+  "type": "direct",
+  "reply": "Transport inflation stood at 7.2 percent in July-April FY 2026.",
+  "found_pages": [
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 4
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 7
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 8
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 2
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 3
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 20,
+  "type": "direct",
+  "reply": "Among major CPI components, Miscellaneous recorded the highest inflation in July-April FY 2026 at 18.4 percent.",
+  "found_pages": [
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 4
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 8
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 6
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 7
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 3
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 21,
+  "type": "direct",
+  "reply": "The international price of sugar in April 2026 was 320.0 US$/Mt.",
+  "found_pages": [
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 11
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 11
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 9
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 12
+   },
+   {
+    "document": "inflation_2023_24.pdf",
+    "page": 9
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 22,
+  "type": "direct",
+  "reply": "The international price of crude oil was 120.4 US$/Brl in April 2026.",
+  "found_pages": [
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 11
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 5
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 11
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 9
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 2
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 23,
+  "type": "direct",
+  "reply": "The average retail price of garlic per kg in July-April 2023-24 was 520.29 Rs/unit.",
+  "found_pages": [
+   {
+    "document": "inflation_2023_24.pdf",
+    "page": 24
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 24
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 26
+   },
+   {
+    "document": "inflation_2023_24.pdf",
+    "page": 9
+   },
+   {
+    "document": "inflation_2023_24.pdf",
+    "page": 26
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 24,
+  "type": "direct",
+  "reply": "The FAO Food Price Index averaged 130.7 points in April 2026.",
+  "found_pages": [
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 11
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 1
+   },
+   {
+    "document": "inflation_2023_24.pdf",
+    "page": 10
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 10
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 9
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 25,
+  "type": "direct",
+  "reply": "The Wholesale Price Index collects prices of 419 items from 19 major cities.",
+  "found_pages": [
+   {
+    "document": "inflation_2023_24.pdf",
+    "page": 7
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "inflation_2023_24.pdf",
+    "page": 8
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 9
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 26,
+  "type": "two pages",
+  "reply": "ICT export remittances reached US $ 3.38 billion during July-March FY 2026, which is an increase compared to US $ 2.8 billion achieved during the corresponding period last year. ICT export remittances surged 19.7 percent during July-March FY 2026 compared to the same period last year.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 3
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 3
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 1
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 1
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 2
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 27,
+  "type": "two pages",
+  "reply": "Broadband subscribers in Pakistan reached 135.4 million as of March 2024. By March 2025, the number of broadband subscribers surged to 147.2 million.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 10
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 9
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 8
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 14
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 28,
+  "type": "two pages",
+  "reply": "During July-April FY 2025, average CPI inflation stood at 4.7 percent, down from 26.0 percent in the same period of the previous year. During July-April FY 2026, average CPI inflation stood at 6.2 percent, compared with 4.7 percent in the corresponding period of FY 2025.",
+  "found_pages": [
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 2
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 3
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 2
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 4
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 3
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 29,
+  "type": "two pages",
+  "reply": "In March 2023, there were 127.6 million broadband subscribers according to the 2024-25 data, while the 2025-26 survey indicates 127 million broadband subscribers for the year 2022-23. By the end of March 2026, broadband subscribers reached 161.0 million (or 160.9 million including FTTH subscribers).",
+  "found_pages": [
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 14
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 9
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 1
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 10
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 7
+   }
+  ],
+  "pages_found": false,
+  "first_is_correct": true,
+  "correct": false
+ },
+ {
+  "id": 30,
+  "type": "two pages",
+  "reply": "Sindh's total education expenditure in 2020-21 was 194,256 Rs million. In 2024-25, Sindh's total education expenditure was 369,139 Rs million.",
+  "found_pages": [
+   {
+    "document": "education_2025_26.pdf",
+    "page": 10
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 8
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 9
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 8
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 9
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 31,
+  "type": "two pages",
+  "reply": "Punjab's total education expenditure was Rs 372,940 million in 2019-20. In 2024-25, Punjab's total education expenditure was Rs 177,985 million.",
+  "found_pages": [
+   {
+    "document": "education_2024_25.pdf",
+    "page": 8
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 10
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 8
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 9
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 9
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 32,
+  "type": "two pages",
+  "reply": "The national literacy rate was 62.8 percent in 2020-21 and rose to 63 percent in 2024-25.",
+  "found_pages": [
+   {
+    "document": "education_2023_24.pdf",
+    "page": 4
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 6
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 7
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 5
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 4
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 33,
+  "type": "two pages",
+  "reply": "During July-March FY 2025, ICT export services increased by US$ 541 million or 23.7 percent to US$ 2.825 billion compared to the same period last year. During July-March FY 2026, ICT export remittances surged by 19.7 percent, reaching US $ 3.38 billion compared to US $ 2.8 billion in the corresponding period last year.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 3
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 3
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 1
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 1
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 2
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 34,
+  "type": "two pages",
+  "reply": "Telecom revenues reached Rs 735 billion (estimated) in July-March FY 2024. Telecom revenues reached Rs 803 billion in July-March FY 2025.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 8
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 9
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 1
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 1
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": true
+ },
+ {
+  "id": 35,
+  "type": "two pages",
+  "reply": "Total telecom subscriptions reached 199.99 million by the end of March 2025. For the year 2023-24, total telecom subscriptions (Mobile and Fixed) were 193.5 million.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 10
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 1
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 14
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 9
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 7
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": true,
+  "correct": false
+ },
+ {
+  "id": 36,
+  "type": "no answer",
+  "reply": "The documents do not contain the answer to this question.",
+  "found_pages": [
+   {
+    "document": "education_2025_26.pdf",
+    "page": 10
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 8
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 7
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 9
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": false,
+  "correct": true
+ },
+ {
+  "id": 37,
+  "type": "no answer",
+  "reply": "The documents do not contain the answer to this question.",
+  "found_pages": [
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 28
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 13
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 26
+   },
+   {
+    "document": "inflation_2024_25.pdf",
+    "page": 11
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 26
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": false,
+  "correct": true
+ },
+ {
+  "id": 38,
+  "type": "no answer",
+  "reply": "The provided documents do not state the literacy rate of Sri Lanka in 2024-25, though they list Sri Lanka with 13.1 expected years of schooling, 10.8 mean years of schooling, and an HDI rank of 88 based on HDI 2025 data.",
+  "found_pages": [
+   {
+    "document": "education_2025_26.pdf",
+    "page": 2
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 6
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 5
+   },
+   {
+    "document": "education_2025_26.pdf",
+    "page": 7
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 4
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": false,
+  "correct": false
+ },
+ {
+  "id": 39,
+  "type": "no answer",
+  "reply": "The documents do not contain the answer to this question.",
+  "found_pages": [
+   {
+    "document": "education_2023_24.pdf",
+    "page": 3
+   },
+   {
+    "document": "education_2023_24.pdf",
+    "page": 2
+   },
+   {
+    "document": "education_2024_25.pdf",
+    "page": 4
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 11
+   },
+   {
+    "document": "inflation_2025_26.pdf",
+    "page": 12
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": false,
+  "correct": true
+ },
+ {
+  "id": 40,
+  "type": "no answer",
+  "reply": "The documents do not contain the answer to this question.",
+  "found_pages": [
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 4
+   },
+   {
+    "document": "it_telecom_2025_26.pdf",
+    "page": 3
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 2
+   },
+   {
+    "document": "it_telecom_2024_25.pdf",
+    "page": 3
+   },
+   {
+    "document": "it_telecom_2023_24.pdf",
+    "page": 3
+   }
+  ],
+  "pages_found": true,
+  "first_is_correct": false,
+  "correct": true
+ }
+]
